@@ -121,7 +121,7 @@ The visual theme is monospace-terminal throughout: deep blacks, emerald greens, 
 
 ### Prerequisites
 - Node.js 18+
-- The Irminchain backend running on `http://localhost:3000`
+- The Irminchain backend running on `http://localhost:3000` or `the prod api link`
 
 ### Install & Run
 
