@@ -37,7 +37,7 @@ function AppShell() {
           </div>
           <div className="flex items-center gap-4 text-xs font-mono text-emerald-900">
             <span>{new Date().toLocaleTimeString()}</span>
-            <span>localhost:3000</span>
+           
           </div>
         </div>
 
