@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap');
+
+@import "tailwindcss"; 
+:root {
+  --green: #00cc66;
+  --green-dim: #006633;
+  --green-glow: rgba(0, 204, 102, 0.15);
+  --bg: #020b06;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #003311 #020b06;
+}
+
+*::-webkit-scrollbar {
+  width: 4px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #020b06;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #003311;
+  border-radius: 2px;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Share Tech Mono', monospace;
+}
+
+h1, h2 {
+  font-family: 'Orbitron', monospace;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.25s ease-out forwards;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+/* Subtle CRT flicker on terminal text */
+.terminal-text {
+  animation: flicker 4s infinite;
+}
