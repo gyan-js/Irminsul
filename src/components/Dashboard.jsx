@@ -72,7 +72,7 @@ function SupplyBar({ circulating, max }) {
       <div className="flex justify-between text-xs font-mono text-emerald-800">
         <span>0</span>
         <span>{pct.toFixed(4)}% mined</span>
-        <span>{(max ?? 21000000).toLocaleString()}</span>
+        <span>{(max ?? 10000000).toLocaleString()}</span>
       </div>
     </div>
   );
