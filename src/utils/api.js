@@ -1,4 +1,4 @@
-const BASE = 'http://localhost:3000/api';
+const BASE = 'https://irminsul-backend-production.up.railway.app/api';
 
 async function req(path, opts = {}) {
   const res = await fetch(`${BASE}${path}`, {
