@@ -1,4 +1,4 @@
-# ◈ RasChain — Blockchain Simulation Frontend
+# ◈ Irminchain — Blockchain Simulation Frontend
 
 > A full-featured, real-time blockchain simulation dashboard built with React. Mine blocks, manage wallets, send transactions, and explore the chain — all with a slick matrix-green terminal aesthetic.
 
